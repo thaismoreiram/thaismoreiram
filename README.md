@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/digitando.svg" />
+  <img src="https://raw.githubusercontent.com/thaismoreiram/thaismoreiram/main/assets/digitando.svg" />
 </p>
 
 <p align="center">
