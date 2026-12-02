@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=FF1493&center=true&vCenter=true&width=600&lines=✨+Transformo+problemas+em+produtos+✨;💖+Discovery%2C+dados+e+muito+glitter+💖;🎀+Pessoas+primeiro%2C+sempre+🎀;🌸+Life+in+pink%2C+roadmap+in+order+🌸" />
+  <img src="./assets/digitando.svg" />
 </p>
 
 <p align="center">
